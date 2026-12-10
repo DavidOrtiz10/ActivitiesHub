@@ -114,9 +114,9 @@
     "semantic_hash": "2f596e40649021e5d0d427a94cffe442"
   },
   "src/EventsHub.Domain/Event.cs": {
-    "mtime": 1796942263.7774513,
-    "seen": 1796942544.4242651,
-    "ast_hash": "c6fbb646261a1463c0289e5cbdb2abc6",
+    "mtime": 1796942658.9704418,
+    "seen": 1796942669.866378,
+    "ast_hash": "3e35f2025af6504029c2e9bddc724c46",
     "semantic_hash": ""
   },
   "src/EventsHub.Domain/EventsHub.Domain.csproj": {
