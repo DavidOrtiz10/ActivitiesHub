@@ -45,7 +45,7 @@ dotnet test EventsHub.slnx
 | `src/EventsHub.Application` | Reserved application layer, currently empty ([README](src/EventsHub.Application/README.md)) |
 | `src/EventsHub.OpenApi`, `src/nswag`, `src/openapi` | OpenAPI document and C# client generation ([README](src/EventsHub.OpenApi/README.md)) |
 | `web/EventsHub` | React frontend ([README](web/EventsHub/README.md)) |
-| `tests/EventsHub.UnitTests` | NUnit tests ([README](tests/EventsHub.UnitTests/README.md)) |
+| `tests/EventsHub.Api.UnitTests` | NUnit tests ([README](tests/EventsHub.Api.UnitTests/README.md)) |
 | `tests/EventsHub.IntegrationTests` | Bruno API tests ([README](tests/EventsHub.IntegrationTests/README.md)) |
 | `Docs/` | Architecture and course guides |
 

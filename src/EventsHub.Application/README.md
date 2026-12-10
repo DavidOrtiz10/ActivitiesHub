@@ -91,7 +91,7 @@ If a source member and the matching destination member have different types, the
 - A collection member maps only into a destination type that a `List<T>` is assignable to (`List<T>`, `IList<T>`, `ICollection<T>`, `IEnumerable<T>`, `IReadOnlyList<T>`). Arrays and sets are rejected at startup.
 - Data that refers to itself (a cycle) is not detected and would recurse. There is no `IQueryable` projection.
 - A profile instance belongs to one `Mapper`. `AddMapper` creates new profile instances itself.
-- The unit tests are in `tests/EventsHub.UnitTests/Core/MapperTests.cs`.
+- The unit tests are in `tests/EventsHub.Api.UnitTests/Core/MapperTests.cs`.
 
 ## When you add code
 

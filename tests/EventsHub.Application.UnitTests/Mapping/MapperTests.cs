@@ -2,7 +2,7 @@ using EventsHub.Application.Core.Mapping;
 using EventsHub.Domain;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace EventsHub.UnitTests.Core;
+namespace EventsHub.Application.UnitTests.Mapping;
 
 [TestFixture]
 public class MapperTests

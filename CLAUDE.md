@@ -14,7 +14,7 @@ Backend (run from repo root; solution file is `EventsHub.slnx`):
 dotnet build EventsHub.slnx
 dotnet run --project src/EventsHub.Api            # https://localhost:5001
 dotnet test EventsHub.slnx
-dotnet test tests/EventsHub.UnitTests --filter "FullyQualifiedName~EventsControllerTests.GetEventsAsync_WhenEventsExists_ReturnsAllEvents"
+dotnet test tests/EventsHub.Api.UnitTests --filter "FullyQualifiedName~EventsControllerTests.GetEventsAsync_WhenEventsExists_ReturnsAllEvents"
 dotnet ef migrations add <Name> --project src/EventsHub.Persistence --startup-project src/EventsHub.Api
 ```
 
@@ -44,7 +44,7 @@ Frontend: `App.tsx` fetches `https://localhost:5001/api/v1/events` with axios (U
 
 ## Tests
 
-- `tests/EventsHub.UnitTests` (NUnit 4): `GlobalTestSetup` (`[SetUpFixture]`) creates a single shared `AppDbContext` against a real SQLite file (`EventsHub.db` in the test output dir), runs migrations and seeds it. Tests instantiate controllers directly with `GlobalTestSetup.AppDbContext`, and assert on `ActionResult<T>.Value` / `.Result`.
+- `tests/EventsHub.Api.UnitTests` (NUnit 4): `GlobalTestSetup` (`[SetUpFixture]`) creates a single shared `AppDbContext` against a real SQLite file (`EventsHub.db` in the test output dir), runs migrations and seeds it. Tests instantiate controllers directly with `GlobalTestSetup.AppDbContext`, and assert on `ActionResult<T>.Value` / `.Result`.
 - `tests/EventsHub.IntegrationTests` is a Bruno (OpenCollection YAML) collection, not a .NET project. It targets `https://localhost:5001/api/v1` (`environments/local.yml`) and needs the API running. Some requests hard-code event IDs from a seeded database.
 
 ## Conventions

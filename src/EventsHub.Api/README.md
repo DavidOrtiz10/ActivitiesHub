@@ -61,7 +61,7 @@ This API does not serve Swagger. To browse or regenerate the OpenAPI document, u
 2. Inject `AppDbContext` through the primary constructor, as `EventsController` does.
 3. Use `async` actions with an `Async` suffix that return `ActionResult<T>`.
 4. If the controller needs a new dependency, register it in `Program.cs`. Register it in `src/EventsHub.OpenApi/Program.cs` too if you want to call it from the Swagger UI.
-5. Add unit tests in `tests/EventsHub.UnitTests/Controllers/`, and Bruno requests in `tests/EventsHub.IntegrationTests/`.
+5. Add unit tests in `tests/EventsHub.Api.UnitTests/Controllers/`, and Bruno requests in `tests/EventsHub.IntegrationTests/`.
 
 ## Database migrations
 
@@ -69,5 +69,5 @@ Migrations live in `EventsHub.Persistence`, but this project is the startup proj
 
 ## Tests
 
-- Unit tests: `dotnet test tests/EventsHub.UnitTests` ([README](../../tests/EventsHub.UnitTests/README.md))
+- Unit tests: `dotnet test tests/EventsHub.Api.UnitTests` ([README](../../tests/EventsHub.Api.UnitTests/README.md))
 - Integration tests: Bruno collection, which requires this API to be running ([README](../../tests/EventsHub.IntegrationTests/README.md))

@@ -1,4 +1,4 @@
-# EventsHub.UnitTests
+# EventsHub.Api.UnitTests
 
 NUnit 4 tests for the API controllers. Controllers are instantiated directly, with no web host, and run against a real SQLite database.
 
@@ -11,16 +11,16 @@ From the repository root:
 dotnet test EventsHub.slnx
 
 # This project only
-dotnet test tests/EventsHub.UnitTests
+dotnet test tests/EventsHub.Api.UnitTests
 
 # A single test
-dotnet test tests/EventsHub.UnitTests --filter "FullyQualifiedName~EventsControllerTests.GetEventDetailAsync_WhenEventDoesNotExist_ReturnsNotFound"
+dotnet test tests/EventsHub.Api.UnitTests --filter "FullyQualifiedName~EventsControllerTests.GetEventDetailAsync_WhenEventDoesNotExist_ReturnsNotFound"
 
 # A whole fixture
-dotnet test tests/EventsHub.UnitTests --filter "FullyQualifiedName~EventsControllerTests"
+dotnet test tests/EventsHub.Api.UnitTests --filter "FullyQualifiedName~EventsControllerTests"
 ```
 
-Coverage can be collected with the bundled `coverlet.collector`: `dotnet test tests/EventsHub.UnitTests --collect:"XPlat Code Coverage"`.
+Coverage can be collected with the bundled `coverlet.collector`: `dotnet test tests/EventsHub.Api.UnitTests --collect:"XPlat Code Coverage"`.
 
 ## How the database is set up
 

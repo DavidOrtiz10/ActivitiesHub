@@ -30,7 +30,7 @@ flowchart LR
     DB[("EventsHub.db<br/>SQLite")]
 
     subgraph tests["tests/"]
-        Unit["EventsHub.UnitTests<br/>(NUnit)"]
+        Unit["EventsHub.Api.UnitTests<br/>(NUnit)"]
         Bruno["EventsHub.IntegrationTests<br/>(Bruno)"]
     end
 
@@ -56,7 +56,7 @@ Solid arrows between .NET projects are project references. The Api reaches `Pers
 | `src/EventsHub.Api`                                    | HTTP API, startup, CORS                               | [README](../src/EventsHub.Api/README.md)                |
 | `src/EventsHub.OpenApi` (+ `src/nswag`, `src/openapi`) | OpenAPI document and C# client generation             | [README](../src/EventsHub.OpenApi/README.md)            |
 | `web/EventsHub`                                        | React frontend                                        | [README](../web/EventsHub/README.md)                    |
-| `tests/EventsHub.UnitTests`                            | NUnit tests for controllers                           | [README](../tests/EventsHub.UnitTests/README.md)        |
+| `tests/EventsHub.Api.UnitTests`                            | NUnit tests for controllers                           | [README](../tests/EventsHub.Api.UnitTests/README.md)        |
 | `tests/EventsHub.IntegrationTests`                     | Bruno HTTP collection                                 | [README](../tests/EventsHub.IntegrationTests/README.md) |
 
 ## 3. Request flow: loading the event list

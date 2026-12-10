@@ -7,9 +7,9 @@ public class Event
     public DateTime Date { get; set; } = DateTime.Now;
     public required string Description { get; set; }
     public required string Category { get; set; }
-    public bool IsCancelled { get; set; } = false;
+    public bool IsCancelled { get; set; }
     public required string City { get; set; }
     public required string Venue { get; set; }
-    public required string Latitude { get; set; }
-    public required string Longitude { get; set; }
+    public string Latitude { get; set; } = string.Empty;
+    public string Longitude { get; set; } = string.Empty;
 }

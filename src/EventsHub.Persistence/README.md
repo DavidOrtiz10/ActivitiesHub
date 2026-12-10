@@ -13,7 +13,7 @@ Data access for EventsHub, built on Entity Framework Core 10 with the SQLite pro
 `AppDbContext` does not configure itself; each host does:
 
 - **EventsHub.Api** registers it with `UseSqlite(ConnectionStrings:SqliteConnection)`, then migrates and seeds on startup.
-- **EventsHub.UnitTests** builds it manually with `UseSqlite("Data source=EventsHub.db")`, then migrates and seeds once per test run.
+- **EventsHub.Api.UnitTests** builds it manually with `UseSqlite("Data source=EventsHub.db")`, then migrates and seeds once per test run.
 
 Event dates are seeded relative to `DateTime.Now` and ids are random GUIDs, so every new database has different ids and dates.
 

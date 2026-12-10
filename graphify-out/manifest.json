@@ -18,16 +18,16 @@
     "semantic_hash": "99914b932bd37a50b983c5e7c90ae93b"
   },
   "EventsHub.slnx": {
-    "mtime": 1790613384.2282307,
-    "seen": 1791986168.8980997,
-    "ast_hash": "7a6af93f9bb936fe0d1df3dfbd487d8b",
-    "semantic_hash": "7a6af93f9bb936fe0d1df3dfbd487d8b"
+    "mtime": 1796942323.7822003,
+    "seen": 1796942544.4242651,
+    "ast_hash": "82c07eeeaa9b5870886acf48164d2471",
+    "semantic_hash": ""
   },
   "src/EventsHub.Api/Controllers/EventsController.cs": {
-    "mtime": 1791956238.2717588,
-    "seen": 1791986168.8980997,
-    "ast_hash": "35aecf019da816f6d62b81da12d7c8fb",
-    "semantic_hash": "35aecf019da816f6d62b81da12d7c8fb"
+    "mtime": 1796942263.1143372,
+    "seen": 1796942544.4242651,
+    "ast_hash": "eacba84eb8cb113e3585c802a16a7f6a",
+    "semantic_hash": ""
   },
   "src/EventsHub.Api/Controllers/EventsHubBaseController.cs": {
     "mtime": 1791172031.3199215,
@@ -114,10 +114,10 @@
     "semantic_hash": "2f596e40649021e5d0d427a94cffe442"
   },
   "src/EventsHub.Domain/Event.cs": {
-    "mtime": 1790106960.7378902,
-    "seen": 1791986168.8980997,
-    "ast_hash": "c476b7010c335cf8c273651ac6963c26",
-    "semantic_hash": "c476b7010c335cf8c273651ac6963c26"
+    "mtime": 1796942263.7774513,
+    "seen": 1796942544.4242651,
+    "ast_hash": "c6fbb646261a1463c0289e5cbdb2abc6",
+    "semantic_hash": ""
   },
   "src/EventsHub.Domain/EventsHub.Domain.csproj": {
     "mtime": 1790106960.7388875,
@@ -197,24 +197,6 @@
     "ast_hash": "63824aca377fdb3fcfa242146766a475",
     "semantic_hash": "63824aca377fdb3fcfa242146766a475"
   },
-  "tests/EventsHub.UnitTests/Controllers/EventsControllerTests.cs": {
-    "mtime": 1792041215.5975738,
-    "seen": 1792041488.4590468,
-    "ast_hash": "c88016be92b23104bdb29c1f208b4604",
-    "semantic_hash": ""
-  },
-  "tests/EventsHub.UnitTests/EventsHub.UnitTests.csproj": {
-    "mtime": 1790613780.2716978,
-    "seen": 1791986168.8980997,
-    "ast_hash": "742e9e134924259f0adea73673c7352f",
-    "semantic_hash": "742e9e134924259f0adea73673c7352f"
-  },
-  "tests/EventsHub.UnitTests/GlobalTestSetup.cs": {
-    "mtime": 1790614574.5227757,
-    "seen": 1791986168.8980997,
-    "ast_hash": "5d9076fb20bf99bf05163c8fce4e1c21",
-    "semantic_hash": "5d9076fb20bf99bf05163c8fce4e1c21"
-  },
   "web/EventsHub/eslint.config.js": {
     "mtime": 1796941565.1253188,
     "seen": 1796941679.4574351,
@@ -222,9 +204,9 @@
     "semantic_hash": ""
   },
   "web/EventsHub/package.json": {
-    "mtime": 1796941563.9810596,
-    "seen": 1796941679.4574351,
-    "ast_hash": "c5f79c38b6dae8e38b9a13f6be2d3a2d",
+    "mtime": 1796942323.7809005,
+    "seen": 1796942544.4242651,
+    "ast_hash": "b01b8c4a63cbce0e5f192da0c160597a",
     "semantic_hash": ""
   },
   "web/EventsHub/src/lib/types/index.d.ts": {
@@ -234,9 +216,9 @@
     "semantic_hash": ""
   },
   "web/EventsHub/src/main.tsx": {
-    "mtime": 1796941565.4454973,
-    "seen": 1796941679.4574351,
-    "ast_hash": "9c7b32352ef462aa1216fdcfc68fc7ae",
+    "mtime": 1796942323.7798991,
+    "seen": 1796942544.4242651,
+    "ast_hash": "d84464662b5a73434c951869cc4a694e",
     "semantic_hash": ""
   },
   "web/EventsHub/tsconfig.app.json": {
@@ -282,16 +264,16 @@
     "semantic_hash": "c35472e8257570c9f2cf81f4aa0bc68f"
   },
   "CLAUDE.md": {
-    "mtime": 1791985368.9262109,
-    "seen": 1791986168.8980997,
-    "ast_hash": "9a27825e12d2549bbdfa55db0a3d7d48",
-    "semantic_hash": "9a27825e12d2549bbdfa55db0a3d7d48"
+    "mtime": 1796942520.853271,
+    "seen": 1796942544.4242651,
+    "ast_hash": "e8a2f5d45a8c13795590e4668b80952c",
+    "semantic_hash": ""
   },
   "Docs/Architecture.md": {
-    "mtime": 1790886090.115084,
-    "seen": 1791986168.8980997,
-    "ast_hash": "b9cbda3f67fba32f0594711bf1f2c1fc",
-    "semantic_hash": "b9cbda3f67fba32f0594711bf1f2c1fc"
+    "mtime": 1796942521.0540583,
+    "seen": 1796942544.4242651,
+    "ast_hash": "5645c402eddfea7e3d83fc84faf7a054",
+    "semantic_hash": ""
   },
   "Docs/Fundamentals/CleanArchitectureFundamentals.md": {
     "mtime": 1790924943.2495108,
@@ -336,21 +318,21 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1790886091.428456,
-    "seen": 1791986168.8980997,
-    "ast_hash": "c99db19862726bc2018dbd51d40ed38a",
-    "semantic_hash": "c99db19862726bc2018dbd51d40ed38a"
+    "mtime": 1796942521.254267,
+    "seen": 1796942544.4242651,
+    "ast_hash": "1511f5eb296d31e59782d9011d7310fe",
+    "semantic_hash": ""
   },
   "src/EventsHub.Api/README.md": {
-    "mtime": 1790880587.362604,
-    "seen": 1791986168.8980997,
-    "ast_hash": "c6ee39e1e260995a9f0774f5a01f66c3",
-    "semantic_hash": "c6ee39e1e260995a9f0774f5a01f66c3"
+    "mtime": 1796942521.45052,
+    "seen": 1796942544.4242651,
+    "ast_hash": "5fe93d26d169ff3ca6f7e706d54917ce",
+    "semantic_hash": ""
   },
   "src/EventsHub.Application/README.md": {
-    "mtime": 1792041459.5251856,
-    "seen": 1792041488.4590468,
-    "ast_hash": "c1629dc49068ed03e913aea320368e2a",
+    "mtime": 1796942521.649824,
+    "seen": 1796942544.4242651,
+    "ast_hash": "543e36dc10ce687ac0b4396b6cdb1fd8",
     "semantic_hash": ""
   },
   "src/EventsHub.Domain/README.md": {
@@ -366,10 +348,10 @@
     "semantic_hash": "40c302a777cbec4cc4fa90d81932d822"
   },
   "src/EventsHub.Persistence/README.md": {
-    "mtime": 1790880588.4235573,
-    "seen": 1791986168.8980997,
-    "ast_hash": "4c67836167ab6159eeda69e23c7ecd9c",
-    "semantic_hash": "4c67836167ab6159eeda69e23c7ecd9c"
+    "mtime": 1796942521.8575199,
+    "seen": 1796942544.4242651,
+    "ast_hash": "15ff4e864a68368faa5b83b7806139d8",
+    "semantic_hash": ""
   },
   "tests/EventsHub.IntegrationTests/Events/Events - Create- 200.yml": {
     "mtime": 1791258459.3015258,
@@ -443,12 +425,6 @@
     "ast_hash": "4588f89a8530add4e6faad5ca796dcf2",
     "semantic_hash": "4588f89a8530add4e6faad5ca796dcf2"
   },
-  "tests/EventsHub.UnitTests/README.md": {
-    "mtime": 1790880592.6055288,
-    "seen": 1791986168.8980997,
-    "ast_hash": "822cdf418455783ebaaeace1823b957b",
-    "semantic_hash": "822cdf418455783ebaaeace1823b957b"
-  },
   "web/EventsHub/README.md": {
     "mtime": 1796941565.2609267,
     "seen": 1796941679.4574351,
@@ -459,18 +435,6 @@
     "mtime": 1796941565.1648848,
     "seen": 1796941679.4574351,
     "ast_hash": "af03409d7cc106fcc42153b0e4800eea",
-    "semantic_hash": ""
-  },
-  "tests/EventsHub.UnitTests/Core/MapperTests.cs": {
-    "mtime": 1792041242.0134723,
-    "seen": 1792041488.4590468,
-    "ast_hash": "4ccf7989ad2be218159a3a1414b0f175",
-    "semantic_hash": ""
-  },
-  "tests/EventsHub.UnitTests/Events/EditEventTests.cs": {
-    "mtime": 1792041214.5622785,
-    "seen": 1792041488.4590468,
-    "ast_hash": "c104513ad962850d777b0bb9ec2b9ea3",
     "semantic_hash": ""
   },
   ".claude/commands/opsx/apply.md": {
@@ -630,9 +594,9 @@
     "semantic_hash": ""
   },
   "web/EventsHub/src/app/layout/App.tsx": {
-    "mtime": 1796941565.3512795,
-    "seen": 1796941679.4574351,
-    "ast_hash": "b0be019388f64099343b96f047aab218",
+    "mtime": 1796942323.7717354,
+    "seen": 1796942544.4242651,
+    "ast_hash": "24bd4b75eb690588f14c324e8820fb52",
     "semantic_hash": ""
   },
   "openspec/changes/mapper-overrides-nested-collections/.openspec.yaml": {
@@ -666,33 +630,27 @@
     "semantic_hash": ""
   },
   "web/EventsHub/src/app/layout/NavBar.tsx": {
-    "mtime": 1796941565.3661275,
-    "seen": 1796941679.4574351,
-    "ast_hash": "bf02855c213a10dd77861c4697fccdbe",
+    "mtime": 1796942323.778901,
+    "seen": 1796942544.4242651,
+    "ast_hash": "43f047cd5cd3e16e3c430b1906696061",
     "semantic_hash": ""
   },
   "web/EventsHub/src/features/activities/dashboard/ActivityCard.tsx": {
-    "mtime": 1796941565.3970504,
-    "seen": 1796941679.4574351,
-    "ast_hash": "46086997c7adafdf662af8a37f2cb3ac",
+    "mtime": 1796942268.4921243,
+    "seen": 1796942544.4242651,
+    "ast_hash": "274a0a247db3145df57476822fc5ca6b",
     "semantic_hash": ""
   },
   "web/EventsHub/src/features/activities/dashboard/ActivityDashboard.tsx": {
-    "mtime": 1796941565.4008532,
-    "seen": 1796941679.4574351,
-    "ast_hash": "f9593707164ebc6925701475cc7dbe51",
+    "mtime": 1796942323.778901,
+    "seen": 1796942544.4242651,
+    "ast_hash": "1c31c9e1ac14a1878601199ea858400f",
     "semantic_hash": ""
   },
   "web/EventsHub/src/features/activities/dashboard/ActivityList.tsx": {
-    "mtime": 1796941565.4105506,
-    "seen": 1796941679.4574351,
-    "ast_hash": "66456602929afaac2e33787b9860f1b1",
-    "semantic_hash": ""
-  },
-  "web/EventsHub/src/features/activities/details/ActivityDetail.tsx": {
-    "mtime": 1796941565.4204545,
-    "seen": 1796941679.4574351,
-    "ast_hash": "a90423457c5ee2ae2937a1d0d5947e12",
+    "mtime": 1796942269.42098,
+    "seen": 1796942544.4242651,
+    "ast_hash": "ef0a5a7eda53e5ea5f91311705710989",
     "semantic_hash": ""
   },
   "web/EventsHub/public/images/categoryImages/culture.jpg": {
@@ -732,14 +690,14 @@
     "semantic_hash": ""
   },
   "web/EventsHub/src/features/activities/form/ActivityForm.tsx": {
-    "mtime": 1796941565.4340086,
-    "seen": 1796941679.4574351,
-    "ast_hash": "316e216ff5356b78bda3e6d2d712333d",
+    "mtime": 1796942323.7798991,
+    "seen": 1796942544.4242651,
+    "ast_hash": "a5e000c87dd2b0b5e695303206d8c369",
     "semantic_hash": ""
   },
   ".husky/commit-msg": {
-    "mtime": 1796941497.1741197,
-    "seen": 1796941679.4574351,
+    "mtime": 1796942323.781684,
+    "seen": 1796942544.4242651,
     "ast_hash": "6bbf6d9bb6bfea42a8da3d5b2dd02bbf",
     "semantic_hash": ""
   },
@@ -768,15 +726,195 @@
     "semantic_hash": ""
   },
   ".husky/task-runner.json": {
-    "mtime": 1796941497.3196318,
-    "seen": 1796941679.4574351,
-    "ast_hash": "143221b32eb40dccacdd0ba0a1acba61",
+    "mtime": 1796942323.7822003,
+    "seen": 1796942544.4242651,
+    "ast_hash": "a95e52d5471ffe0694cda6857b300698",
     "semantic_hash": ""
   },
   "Docs/guides/husky-setup.md": {
     "mtime": 1796941497.0487483,
     "seen": 1796941679.4574351,
     "ast_hash": "43ba889041aa362798175bc77a44ff8c",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Api.UnitTests/Controllers/EventsControllerTests.cs": {
+    "mtime": 1796942337.2622905,
+    "seen": 1796942544.4242651,
+    "ast_hash": "d36b7a32916aff6d0391462f25b1cc64",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Api.UnitTests/EventsHub.Api.UnitTests.csproj": {
+    "mtime": 1796942264.5135708,
+    "seen": 1796942544.4242651,
+    "ast_hash": "d7b4cc47ff5a548d96254224afa4be37",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Api.UnitTests/GlobalTestSetup.cs": {
+    "mtime": 1796942264.694619,
+    "seen": 1796942544.4242651,
+    "ast_hash": "02f531c99a38bfce388b1b1e4a3c2a79",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Application.UnitTests/EventsHub.Application.UnitTests.csproj": {
+    "mtime": 1796942336.63022,
+    "seen": 1796942544.4242651,
+    "ast_hash": "b3377cf75a306c2e240ee0fe4fe20a77",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Application.UnitTests/Events/CreateEventTests.cs": {
+    "mtime": 1796942337.5507178,
+    "seen": 1796942544.4242651,
+    "ast_hash": "384edbf3cbf78720b1a7f3c55d58735b",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Application.UnitTests/Events/DeleteEventTests.cs": {
+    "mtime": 1796942337.8102102,
+    "seen": 1796942544.4242651,
+    "ast_hash": "0e8fba77a93cf4ed7577065afcb34dfa",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Application.UnitTests/Events/EditEventTests.cs": {
+    "mtime": 1796942338.0729966,
+    "seen": 1796942544.4242651,
+    "ast_hash": "c68164ee075a8bb3bda077515b6391d5",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Application.UnitTests/Events/GetEventDetailsTests.cs": {
+    "mtime": 1796942338.333123,
+    "seen": 1796942544.4242651,
+    "ast_hash": "7dfd3ff13f2da917ff8b08e14e97767c",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Application.UnitTests/Events/GetEventListTests.cs": {
+    "mtime": 1796942338.5900183,
+    "seen": 1796942544.4242651,
+    "ast_hash": "a10518923d41aeffb835b041c87caa2e",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Application.UnitTests/Events/HandlerTestBase.cs": {
+    "mtime": 1796942338.8505278,
+    "seen": 1796942544.4242651,
+    "ast_hash": "866c6f779708c29fe3e26101663da637",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Application.UnitTests/Mapping/MapperTests.cs": {
+    "mtime": 1796942336.7824693,
+    "seen": 1796942544.4242651,
+    "ast_hash": "8041c92c89da4613253b06806f015efc",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/app/router/Routes.tsx": {
+    "mtime": 1796942267.9628792,
+    "seen": 1796942544.4242651,
+    "ast_hash": "f6d2223bf8851e61ab16c6569ad2357e",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/app/shared/components/MenuItemLink.tsx": {
+    "mtime": 1796942336.358568,
+    "seen": 1796942544.4242651,
+    "ast_hash": "e0257b999b91247001dd415eb96feadc",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/features/activities/dashboard/ActivityFilters.tsx": {
+    "mtime": 1796942269.0788395,
+    "seen": 1796942544.4242651,
+    "ast_hash": "c0ce6e94ea1ad2cbda6ed7c90f6f88e1",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/features/activities/details/ActivityDetailPage.tsx": {
+    "mtime": 1796942269.6331427,
+    "seen": 1796942544.4242651,
+    "ast_hash": "fe0aea4b9d2a9e098fc8f16e3be72a83",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/features/activities/details/ActivityDetailsChat.tsx": {
+    "mtime": 1796942269.8030329,
+    "seen": 1796942544.4242651,
+    "ast_hash": "49ded36e05ed5f0e62f55725282f07e8",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/features/activities/details/ActivityDetailsHeader.tsx": {
+    "mtime": 1796942513.2459311,
+    "seen": 1796942544.4242651,
+    "ast_hash": "bfd605e49c531a57948b130e8d1fec37",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/features/activities/details/ActivityDetailsInfo.tsx": {
+    "mtime": 1796942270.1429007,
+    "seen": 1796942544.4242651,
+    "ast_hash": "21ad9b3019c6a9aaa015cdb3e6d5cd92",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/features/activities/details/ActivityDetailsSidebar.tsx": {
+    "mtime": 1796942270.3094206,
+    "seen": 1796942544.4242651,
+    "ast_hash": "a9956857bf6e356ffa098e16d1be0056",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/features/counter/Counter.tsx": {
+    "mtime": 1796942270.8170662,
+    "seen": 1796942544.4242651,
+    "ast_hash": "b404b237800b70f5bd68188de0007057",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/features/home/HomePage.tsx": {
+    "mtime": 1796942335.4300098,
+    "seen": 1796942544.4242651,
+    "ast_hash": "9a52b5877b15f0854fb547ce2d463b05",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/lib/api/agent.ts": {
+    "mtime": 1796942271.3281274,
+    "seen": 1796942544.4242651,
+    "ast_hash": "12934104b1adb5feb3ac4a5394aa8970",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/lib/hooks/useActivities.ts": {
+    "mtime": 1796942271.5057423,
+    "seen": 1796942544.4242651,
+    "ast_hash": "2a6e96cf3cdafb571fad30244adfd63f",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/lib/hooks/useStore.ts": {
+    "mtime": 1796942271.679449,
+    "seen": 1796942544.4242651,
+    "ast_hash": "b675ee7f0351e6a4559d1030b96943a2",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/lib/stores/counterStore.ts": {
+    "mtime": 1796942271.8692148,
+    "seen": 1796942544.4242651,
+    "ast_hash": "1e63fc6568e4a1f583fd5210878a8dc2",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/lib/stores/store.ts": {
+    "mtime": 1796942272.0376873,
+    "seen": 1796942544.4242651,
+    "ast_hash": "f92929282171c381f59cf8699bc5bd3f",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/lib/stores/uiStore.ts": {
+    "mtime": 1796942272.217056,
+    "seen": 1796942544.4242651,
+    "ast_hash": "647363055b68c48c7625f61c5c98d583",
+    "semantic_hash": ""
+  },
+  "web/EventsHub/src/lib/utils/util.ts": {
+    "mtime": 1796942272.3915396,
+    "seen": 1796942544.4242651,
+    "ast_hash": "c986aec267ec98c9f1bcec6c63ec4e13",
+    "semantic_hash": ""
+  },
+  "Docs/guides/ContainersImplementationGuide.md": {
+    "mtime": 1796942262.7972615,
+    "seen": 1796942544.4242651,
+    "ast_hash": "3f13822975b40ceca839dd12da54ead9",
+    "semantic_hash": ""
+  },
+  "tests/EventsHub.Api.UnitTests/README.md": {
+    "mtime": 1796942522.0518823,
+    "seen": 1796942544.4242651,
+    "ast_hash": "4fd6c8a32a3cab727e21788b013338e6",
     "semantic_hash": ""
   }
 }
