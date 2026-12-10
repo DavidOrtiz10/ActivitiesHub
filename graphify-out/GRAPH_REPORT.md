@@ -1,17 +1,17 @@
-# Graph Report - EventsHub  (2026-10-15)
+# Graph Report - EventsHub  (2026-12-10)
 
 ## Corpus Check
-- 96 files · ~76,109 words
+- 109 files · ~107,554 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 9 file(s) not represented in the graph (top: (none) 7, .nswag 1, .css 1)
+- Unclassified: 12 file(s) not represented in the graph (top: (none) 10, .nswag 1, .css 1)
 
 ## Summary
-- 840 nodes · 1393 edges · 68 communities (47 shown, 21 thin omitted)
-- Extraction: 88% EXTRACTED · 12% INFERRED · 0% AMBIGUOUS · INFERRED: 163 edges (avg confidence: 0.87)
+- 926 nodes · 1498 edges · 71 communities (48 shown, 23 thin omitted)
+- Extraction: 89% EXTRACTED · 11% INFERRED · 0% AMBIGUOUS · INFERRED: 160 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7c98b561`
+- Built from commit: `db53add8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,7 +19,7 @@
 - Event
 - Task
 - EventsHub Architecture Document
-- EventsHub.Persistence
+- EventsController
 - EventsHub.UnitTests.csproj
 - EventsHub.IntegrationTests README
 - WeatherForecast
@@ -34,53 +34,51 @@
 - CQRS (Greg Young)
 - https
 - EventsHub.OpenApi
-- main.tsx
+- App.tsx
 - dependencies
-- icons.svg (SVG sprite sheet)
+- Command
 - Requirements
-- vite.config.ts
+- AppDbContext
 - scripts
 - Requirement: Per-member overrides
 - Projections and Read Model Rebuilding
-- EventsControllerTests
+- IMapper
 - tsconfig.json
 - Result Pattern vs Exceptions
-- favicon.svg (Vite logo favicon)
-- Handler
-- EventsControllerTests.cs
+- Part 1: .NET + npm in the same repo (e.g. EventsHub)
+- EventsHubBaseController
+- IRequest
 - index.d.ts
 - Configuration and the Options Pattern
 - Events Bruno folder
 - WeatherForecast Bruno folder
 - Decisions
 - MapperTests
-- MappingProfiles
+- Part 3: npm only, `package.json` in the repo root (Husky v9)
 - TypeMap
 - openspec-explore/SKILL.md
 - Layered by Project, Not by Behavior
-- EventsHubBaseController
+- ActivityDashboard.tsx
 - explore.md
 - CLAUDE.md (project guidance)
-- DateTime
-- OpenAPI Manual Setup Guide (OpenApi 1.md)
 - EventsHub.Application.Core.Mapping
+- OpenAPI Manual Setup Guide (OpenApi 1.md)
+- Part 4: npm only, `package.json` in a subfolder (Husky v9)
 - EventsHub Web README
 - EventsHub Root README
-- IMapper
-- 20260907164228_InitialCreate.Designer.cs
-- Proposal
-- OrderCopy
-- eslint.config.js
+- Part 2: .NET only (Husky.Net)
+- Command
+- husky-setup.md
+- task-runner.json
+- lint-staged
 - axios
-- Proposal
-- Decisions
 
 ## God Nodes (most connected - your core abstractions)
 1. `MapperTests` - 49 edges
 2. `Mapper` - 33 edges
 3. `Profile` - 30 edges
-4. `TypeMap` - 24 edges
-5. `Event` - 24 edges
+4. `Event` - 26 edges
+5. `TypeMap` - 24 edges
 6. `EventsHub Architecture Document` - 21 edges
 7. `EventsRpcClient` - 20 edges
 8. `WeatherForecastRpcClient` - 19 edges
@@ -88,16 +86,16 @@
 10. `compilerOptions` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Context` --references--> `Mapper`  [INFERRED]
-  openspec/changes/mapper-overrides-nested-collections/design.md → src/EventsHub.Application/Core/Mapping/Mapper.cs
 - `1. A public `Mapper` built from profiles replaces `MapperRegistry`` --references--> `Mapper`  [INFERRED]
   openspec/changes/mapper-overrides-nested-collections/design.md → src/EventsHub.Application/Core/Mapping/Mapper.cs
+- `Context` --references--> `Mapper`  [INFERRED]
+  openspec/changes/mapper-overrides-nested-collections/design.md → src/EventsHub.Application/Core/Mapping/Mapper.cs
+- `1. Mapper core` --references--> `EventsController`  [INFERRED]
+  openspec/changes/archive/2026-10-14-replace-automapper-custom-mapper/tasks.md → src/EventsHub.Api/Controllers/EventsController.cs
+- `1. Mapper core` --references--> `Mapper`  [INFERRED]
+  openspec/changes/archive/2026-10-14-replace-automapper-custom-mapper/tasks.md → src/EventsHub.Application/Core/Mapping/Mapper.cs
 - `Risks / Trade-offs` --references--> `Mapper`  [INFERRED]
   openspec/changes/mapper-overrides-nested-collections/design.md → src/EventsHub.Application/Core/Mapping/Mapper.cs
-- `What Changes` --references--> `Mapper`  [INFERRED]
-  openspec/changes/mapper-overrides-nested-collections/proposal.md → src/EventsHub.Application/Core/Mapping/Mapper.cs
-- `What Changes` --references--> `MappingProfiles`  [INFERRED]
-  openspec/changes/mapper-overrides-nested-collections/proposal.md → src/EventsHub.Application/Core/Mapping/MappingProfiles.cs
 
 ## Import Cycles
 - None detected.
@@ -108,29 +106,24 @@
 - **OpenAPI Document and C# Client Generation Flow** — docs_guides_openapi_1_openapi_host_program, docs_guides_openapi_1_nswag_config, docs_guides_openapi_1_nswag_local_tool, docs_guides_openapi_1_generation_pipeline, src_eventshub_openapi_readme_generated_rpc_clients [EXTRACTED 1.00]
 - **Mutation requests reusing Get-404 test script** — tests_eventshub_integrationtests_events_events___create__200, tests_eventshub_integrationtests_events_events___edit___204, tests_eventshub_integrationtests_events_events___delete__200, tests_eventshub_integrationtests_events_events___get___404 [INFERRED 0.85]
 - **CQRS Distributed Reliability Patterns** — docs_fundamentals_cqrsfundamentals_eventual_consistency, docs_fundamentals_cqrsfundamentals_outbox_pattern, docs_fundamentals_cqrsfundamentals_sagas, docs_fundamentals_cqrsfundamentals_idempotency_concurrency, docs_fundamentals_cqrsfundamentals_projections [INFERRED 0.85]
-- **Social/brand link icons (Vite template)** — web_eventshub_public_icons_bluesky_icon, web_eventshub_public_icons_discord_icon, web_eventshub_public_icons_github_icon, web_eventshub_public_icons_x_icon [INFERRED 0.85]
 
-## Communities (68 total, 21 thin omitted)
+## Communities (71 total, 23 thin omitted)
 
 ### Community 0 - "Event"
-Cohesion: 0.05
-Nodes (32): EventsController, Command, Event, CreateEvent, Handler, Command, Id, DeleteEvent (+24 more)
+Cohesion: 0.13
+Nodes (15): Handler, GetEventsList, Handler, Query, Event, Category, City, Date (+7 more)
 
 ### Community 1 - "Task"
-Cohesion: 0.06
+Cohesion: 0.07
 Nodes (21): EventsHub.OpenApi.Client, ApiException, ApiException, Result, Headers, Response, StatusCode, DateFormatConverter (+13 more)
 
 ### Community 2 - "EventsHub Architecture Document"
 Cohesion: 0.20
 Nodes (14): EventsHub Architecture Document, API Startup (migrate + seed + CORS), Brittle Bruno Test with Fixed Event Id, Activity vs Event Model Divergence (lat/long types), Request Flow: Loading the Event List, EventsHub.Api README, CORS Origins localhost:3000, Events API Endpoints (/api/v1/events, /{id}, weatherforecast) (+6 more)
 
-### Community 3 - "EventsHub.Persistence"
-Cohesion: 0.27
-Nodes (4): EventsHub.Domain, EventsHub.Application.Events.Queries, EventsHub.Application.Events.Commands, EventsHub.Persistence
-
 ### Community 4 - "EventsHub.UnitTests.csproj"
 Cohesion: 0.08
-Nodes (25): net10.0, coverlet.collector (6.0.4), MediatR (14.2.0), Microsoft.AspNetCore.Mvc.NewtonsoftJson (10.0.11), Microsoft.AspNetCore.OpenApi (10.0.11), Microsoft.EntityFrameworkCore.Design (10.0.11), Microsoft.EntityFrameworkCore.Sqlite (10.0.11), Microsoft.NET.Test.Sdk (17.14.0) (+17 more)
+Nodes (25): coverlet.collector (6.0.4), MediatR (14.2.0), Microsoft.AspNetCore.Mvc.NewtonsoftJson (10.0.11), Microsoft.AspNetCore.OpenApi (10.0.11), Microsoft.EntityFrameworkCore.Design (10.0.11), Microsoft.EntityFrameworkCore.Sqlite (10.0.11), Microsoft.NET.Test.Sdk (17.14.0), Moq (4.20.72) (+17 more)
 
 ### Community 5 - "EventsHub.IntegrationTests README"
 Cohesion: 0.29
@@ -153,8 +146,8 @@ Cohesion: 0.10
 Nodes (19): ADDED Requirements, Purpose, Requirement: Incompatible members fail at startup, Requirement: Mapping is defined by profiles, Requirement: Mapping onto an existing instance, Requirement: Mapping to a new instance, Requirement: Null handling, Requirement: Profiles are discovered from assemblies (+11 more)
 
 ### Community 10 - "devDependencies"
-Cohesion: 0.11
-Nodes (18): devDependencies, @babel/core, babel-plugin-react-compiler, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals (+10 more)
+Cohesion: 0.10
+Nodes (21): devDependencies, @babel/core, babel-plugin-react-compiler, eslint, eslint-config-prettier, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh (+13 more)
 
 ### Community 11 - "Event"
 Cohesion: 0.12
@@ -165,8 +158,8 @@ Cohesion: 0.12
 Nodes (16): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+8 more)
 
 ### Community 13 - "EventsHub/package.json"
-Cohesion: 0.13
-Nodes (14): @babel/core, babel-plugin-react-compiler, @emotion/react, @emotion/styled, @mui/icons-material, @types/babel__core, @types/node, @types/react (+6 more)
+Cohesion: 0.09
+Nodes (26): @babel/core, babel-plugin-react-compiler, @emotion/react, @emotion/styled, eslint, eslint-config-prettier, @eslint/js, eslint-plugin-react-hooks (+18 more)
 
 ### Community 14 - "Software Testing Fundamentals Guide"
 Cohesion: 0.19
@@ -184,25 +177,25 @@ Nodes (9): ASPNETCORE_ENVIRONMENT, applicationUrl, commandName, dotnetRunMessage
 Cohesion: 0.22
 Nodes (8): ASPNETCORE_ENVIRONMENT, applicationUrl, commandName, environmentVariables, launchBrowser, profiles, EventsHub.OpenApi, $schema
 
-### Community 18 - "main.tsx"
-Cohesion: 0.32
-Nodes (5): @fontsource/roboto, @mui/material, react, react-dom, App()
+### Community 18 - "App.tsx"
+Cohesion: 0.25
+Nodes (7): @fontsource/roboto, @mui/icons-material, react, react-dom, App(), NavBar(), Props
 
 ### Community 19 - "dependencies"
 Cohesion: 0.25
 Nodes (8): dependencies, @emotion/react, @emotion/styled, @fontsource/roboto, @mui/icons-material, @mui/material, react, react-dom
 
-### Community 20 - "icons.svg (SVG sprite sheet)"
-Cohesion: 0.29
-Nodes (8): icons.svg (SVG sprite sheet), bluesky-clip clipPath, bluesky-icon, discord-icon, documentation-icon, github-icon, social-icon, x-icon
+### Community 20 - "Command"
+Cohesion: 0.22
+Nodes (3): Command, Event, EditEventTests
 
 ### Community 21 - "Requirements"
 Cohesion: 0.10
 Nodes (19): object-mapping Specification, Purpose, Requirement: Incompatible members fail at startup, Requirement: Mapping is defined by profiles, Requirement: Mapping onto an existing instance, Requirement: Mapping to a new instance, Requirement: Null handling, Requirement: Profiles are discovered from assemblies (+11 more)
 
-### Community 22 - "vite.config.ts"
-Cohesion: 0.40
-Nodes (4): @rolldown/plugin-babel, vite, vite-plugin-mkcert, @vitejs/plugin-react
+### Community 22 - "AppDbContext"
+Cohesion: 0.18
+Nodes (5): AppDbContext, Events, DbInitializer, GlobalTestSetup, AppDbContext
 
 ### Community 23 - "scripts"
 Cohesion: 0.40
@@ -216,21 +209,33 @@ Nodes (17): ADDED Requirements, MODIFIED Requirements, Requirement: Destination 
 Cohesion: 0.67
 Nodes (3): Event Sourcing, Eventual Consistency, Projections and Read Model Rebuilding
 
-### Community 30 - "Handler"
-Cohesion: 0.24
-Nodes (8): 2. Public surface mirrors AutoMapper's subset in use, Context, Design, Goals / Non-Goals, Risks / Trade-offs, Why, EditEvent, Handler
+### Community 26 - "IMapper"
+Cohesion: 0.06
+Nodes (35): 1. Live in `EventsHub.Application/Core`, no new project, 2. Public surface mirrors AutoMapper's subset in use, 3. Convention is member-name equality, resolved once at startup, 4. Immutable registry shared as a singleton, 5. Errors, 6. Extension point for future profiles, Context, Decisions (+27 more)
+
+### Community 29 - "Part 1: .NET + npm in the same repo (e.g. EventsHub)"
+Cohesion: 0.13
+Nodes (15): Optional: add Prettier (code formatting), Part 1: .NET + npm in the same repo (e.g. EventsHub), Skipping hooks (use sparingly), Step 10: Commit the Husky files, Step 11: Setup for a new teammate or CI, Step 1: Check prerequisites, Step 2: Install Husky.Net as a local tool, Step 3: Install the Git hooks (+7 more)
+
+### Community 30 - "EventsHubBaseController"
+Cohesion: 0.29
+Nodes (3): EventsHubBaseController, Mediator, WeatherForecastController
+
+### Community 31 - "IRequest"
+Cohesion: 0.22
+Nodes (8): Command, Event, Command, Id, DeleteEvent, GetEventQueries, Query, Id
 
 ### Community 36 - "Decisions"
 Cohesion: 0.14
 Nodes (13): 1. A public `Mapper` built from profiles replaces `MapperRegistry`, 2. Maps are compiled once into delegates, 3. A mismatched member is an error unless something converts it, 4. Nested members are replaced, not merged, 5. Collections target `List<T>`, 6. Namespace follows the folder, 7. Profiles are discovered with a public parameterless constructor, Context (+5 more)
 
 ### Community 37 - "MapperTests"
-Cohesion: 0.06
-Nodes (51): 3. Remove AutoMapper and document, Mapper, Profile, Maps, Address, City, AddressCopy, City (+43 more)
+Cohesion: 0.05
+Nodes (57): 3. Remove AutoMapper and document, Mapper, Profile, Maps, Address, City, AddressCopy, City (+49 more)
 
-### Community 38 - "MappingProfiles"
-Cohesion: 0.25
-Nodes (5): 1. Live in `EventsHub.Application/Core`, no new project, Migration Plan, MappingProfiles, Command, Event
+### Community 38 - "Part 3: npm only, `package.json` in the repo root (Husky v9)"
+Cohesion: 0.13
+Nodes (15): Optional: add Prettier (code formatting), Part 3: npm only, `package.json` in the repo root (Husky v9), Skipping hooks (use sparingly), Step 10: Commit the Husky files, Step 11: Setup for a new teammate or CI, Step 1: Check prerequisites, Step 2: Make sure `package.json` and `.gitignore` exist, Step 3: Install Husky (+7 more)
 
 ### Community 39 - "TypeMap"
 Cohesion: 0.09
@@ -244,9 +249,9 @@ Nodes (11): Check for context, Ending Discovery, Guardrails, Handling Different 
 Cohesion: 0.29
 Nodes (6): Anemic Domain / Leaky Abstractions / Over-Engineering, API Contracts and OpenAPI, Mapping and DTO Boundaries (AutoMapper/Mapster/manual), Rich Domain Model / Aggregates, EventsHub.Application README, Intended Application Layer Contents (use cases, DTOs, validation, interfaces)
 
-### Community 42 - "EventsHubBaseController"
-Cohesion: 0.20
-Nodes (4): EventsHub.Api.Controllers, EventsHubBaseController, Mediator, WeatherForecastController
+### Community 42 - "ActivityDashboard.tsx"
+Cohesion: 0.23
+Nodes (11): @mui/material, ActivityCard(), Props, ActivityDashboard(), Props, ActivityList(), Props, ActivityDetail() (+3 more)
 
 ### Community 43 - "explore.md"
 Cohesion: 0.18
@@ -256,13 +261,17 @@ Nodes (10): Check for context, Ending Discovery, Guardrails, OpenSpec Awareness,
 Cohesion: 0.15
 Nodes (10): .claude/CLAUDE.md (graphify skill pointer), architecture-docs Skill, CLAUDE.md (project guidance), Commit Convention feat(<branch>) - <description>, Branch Naming Prefixes (feature/fix/hotfix/chore), Install Graphify + OpenSpec Guide, Graphify (graphifyy knowledge graph tool), Graphify Git Hooks (post-commit/post-checkout rebuild) (+2 more)
 
+### Community 45 - "EventsHub.Application.Core.Mapping"
+Cohesion: 0.06
+Nodes (13): EventsHub.Domain, EventsHub.UnitTests.Core, EventsHub.Application.Core.Mapping, EventsHub.Persistence.Migrations, EventsHub.UnitTests.Events, EventsHub.Application.Events.Queries, EventsHub.Api.Controllers, EventsHub.Application.Events.Commands (+5 more)
+
 ### Community 46 - "OpenAPI Manual Setup Guide (OpenApi 1.md)"
 Cohesion: 0.23
 Nodes (13): Generated Client Lands in src/src (nswag relative path), Current State and Known Inconsistencies, OpenAPI and Client Generation Pipeline, OpenAPI Host Does Not Register AppDbContext, OpenAPI Manual Setup Guide (OpenApi 1.md), Generation Pipeline (run host -> fetch JSON -> nswag run), EventsHub.nswag Codegen Config, NSwag Local Dotnet Tool (nswag.consolecore 14.7.1) (+5 more)
 
-### Community 47 - "EventsHub.Application.Core.Mapping"
-Cohesion: 0.20
-Nodes (4): EventsHub.UnitTests.Core, EventsHub.Application.Core.Mapping, EventsHub.UnitTests.Events, MapperServiceCollectionExtensions
+### Community 47 - "Part 4: npm only, `package.json` in a subfolder (Husky v9)"
+Cohesion: 0.14
+Nodes (14): Optional: add Prettier (code formatting), Part 4: npm only, `package.json` in a subfolder (Husky v9), Skipping hooks (use sparingly), Step 10: Setup for a new teammate or CI, Step 1: Check prerequisites, Step 2: Install Husky, Step 3: Point the `prepare` script at the subfolder, Step 4: Install the hooks (+6 more)
 
 ### Community 48 - "EventsHub Web README"
 Cohesion: 0.29
@@ -272,56 +281,48 @@ Nodes (4): ASP.NET Core dev certificate trust, index.html (Events Hub), EventsHu
 Cohesion: 0.22
 Nodes (5): Git in Practice Guide, Merge, Cherry-pick and Squash, Pull Requests (gh CLI), EventsHub Root README, EventsHub.UnitTests README
 
-### Community 50 - "IMapper"
-Cohesion: 0.29
-Nodes (6): 1. Mapper core, 2. Switch call sites, Tasks, Workflow follow-up, What Changes, IMapper
+### Community 50 - "Part 2: .NET only (Husky.Net)"
+Cohesion: 0.14
+Nodes (14): Part 2: .NET only (Husky.Net), Skipping hooks (use sparingly), Step 10: Commit the Husky files, Step 11: Setup for a new teammate or CI, Step 1: Check prerequisites, Step 2: Create a local tool manifest, Step 3: Install Husky as a local tool, Step 4: Install the Git hooks (+6 more)
 
-### Community 52 - "Proposal"
-Cohesion: 0.29
-Nodes (6): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, What Changes
+### Community 51 - "Command"
+Cohesion: 0.47
+Nodes (3): CreateEvent, Handler, Handler
 
-### Community 63 - "OrderCopy"
-Cohesion: 0.29
-Nodes (6): OrderCopy, Number, Ship, Stops, OrderWithArray, Stops
+### Community 52 - "husky-setup.md"
+Cohesion: 0.50
+Nodes (3): How to use this guide, Installing Husky in a Project: .NET and npm, Where to run the commands (read this once)
 
-### Community 64 - "eslint.config.js"
-Cohesion: 0.29
-Nodes (6): eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, typescript-eslint
+### Community 64 - "lint-staged"
+Cohesion: 0.67
+Nodes (3): lint-staged, *.{json,md,css}, *.{ts,tsx}
 
 ### Community 65 - "axios"
 Cohesion: 0.50
 Nodes (3): axios, dependencies, axios
-
-### Community 66 - "Proposal"
-Cohesion: 0.29
-Nodes (6): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, Why
-
-### Community 67 - "Decisions"
-Cohesion: 0.40
-Nodes (5): 3. Convention is member-name equality, resolved once at startup, 4. Immutable registry shared as a singleton, 5. Errors, 6. Extension point for future profiles, Decisions
 
 ## Ambiguous Edges - Review These
 - `Events - Create- 200 (Bruno request)` → `Events - Get - 404 (Bruno request)`  [AMBIGUOUS]
   tests/EventsHub.IntegrationTests/Events/Events - Create- 200.yml · relation: semantically_similar_to
 
 ## Knowledge Gaps
-- **155 isolated node(s):** `Maps`, `SourceType`, `DestinationType`, `ProfileType`, `SourceType` (+150 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 375 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **21 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **150 isolated node(s):** `Mediator`, `net10.0`, `Microsoft.AspNetCore.OpenApi (10.0.11)`, `Microsoft.EntityFrameworkCore.Design (10.0.11)`, `Microsoft.NET.Sdk.Web` (+145 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 443 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **23 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Profile` connect `MapperTests` to `Event`, `Task`, `Decisions`, `MappingProfiles`, `TypeMap`, `EventsHub.Application.Core.Mapping`, `IMapper`, `Proposal`, `Handler`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Why does `Mapper` connect `MapperTests` to `IMapper`, `Decisions`, `EventsHub.Application.Core.Mapping`, `TypeMap`?**
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
 - **Are the 26 inferred relationships involving `Mapper` (e.g. with `1. Mapper core` and `3. Remove AutoMapper and document`) actually correct?**
   _`Mapper` has 26 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Maps`, `SourceType`, `DestinationType` to the rest of the system?**
-  _155 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `Mediator`, `net10.0`, `Microsoft.AspNetCore.OpenApi (10.0.11)` to the rest of the system?**
+  _150 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Event` be split into smaller, more focused modules?**
-  _Cohesion score 0.0519774011299435 - nodes in this community are weakly interconnected._
-- **Why does `MapperTests` connect `MapperTests` to `OrderCopy`, `EventsHub.Application.Core.Mapping`?**
-  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+- **Why does `Profile` connect `MapperTests` to `Event`, `Task`, `TypeMap`, `EventsHub.Application.Core.Mapping`, `IMapper`?**
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **Are the 9 inferred relationships involving `Profile` (e.g. with `2. Public surface mirrors AutoMapper's subset in use` and `4. Immutable registry shared as a singleton`) actually correct?**
   _`Profile` has 9 INFERRED edges - model-reasoned connections that need verification._
 

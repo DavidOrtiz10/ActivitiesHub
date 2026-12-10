@@ -1,0 +1,6 @@
+#!/bin/sh
+# Forwards to the local graphify hook, if installed
+hook="$(git rev-parse --git-common-dir)/hooks/post-merge"
+if [ -f "$hook" ]; then
+  sh "$hook" "$@"
+fi

@@ -1,1 +1,4 @@
 graphify-out/graph.json merge=graphify
+
+# Husky shell hooks must keep LF line endings
+.husky/* text eol=lf

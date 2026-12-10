@@ -24,12 +24,12 @@ npm install
 
 Run from `web/EventsHub`:
 
-| Command | What it does |
-|---|---|
-| `npm run dev` | Starts the Vite dev server on **https://localhost:3000** |
-| `npm run build` | Type-checks (`tsc -b`) and builds to `dist/` |
-| `npm run preview` | Serves the production build locally |
-| `npm run lint` | Runs ESLint (TypeScript, react-hooks and react-refresh rules) |
+| Command           | What it does                                                  |
+| ----------------- | ------------------------------------------------------------- |
+| `npm run dev`     | Starts the Vite dev server on **https://localhost:3000**      |
+| `npm run build`   | Type-checks (`tsc -b`) and builds to `dist/`                  |
+| `npm run preview` | Serves the production build locally                           |
+| `npm run lint`    | Runs ESLint (TypeScript, react-hooks and react-refresh rules) |
 
 The dev server uses `vite-plugin-mkcert` to create and trust a local HTTPS certificate. The first run may ask for permission to install the certificate authority.
 

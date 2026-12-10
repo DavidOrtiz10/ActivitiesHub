@@ -1,4 +1,4 @@
-import { Group } from "@mui/icons-material";
+import { Group } from '@mui/icons-material'
 import {
   AppBar,
   Box,
@@ -8,11 +8,11 @@ import {
   MenuList,
   Toolbar,
   Typography,
-} from "@mui/material";
+} from '@mui/material'
 
 type Props = {
-  openForm: () => void;
-};
+  openForm: () => void
+}
 
 export default function NavBar({ openForm }: Props) {
   return (
@@ -20,25 +20,25 @@ export default function NavBar({ openForm }: Props) {
       <AppBar
         position="static"
         sx={{
-          background: "linear-gradient(90deg, #0F172A 0%, #1E293B 100%)",
-          boxShadow: "0 4px 20px rgba(0,0,0,0.25)",
+          background: 'linear-gradient(90deg, #0F172A 0%, #1E293B 100%)',
+          boxShadow: '0 4px 20px rgba(0,0,0,0.25)',
         }}
       >
         <Container maxWidth="xl">
           <Toolbar
             sx={{
-              display: "flex",
-              justifyContent: "space-between",
+              display: 'flex',
+              justifyContent: 'space-between',
             }}
           >
             <MenuList>
-              <MenuItem sx={{ display: "flex", gap: 2 }}>
-                <Group sx={{ color: "#FBBF24" }} fontSize="large" />
+              <MenuItem sx={{ display: 'flex', gap: 2 }}>
+                <Group sx={{ color: '#FBBF24' }} fontSize="large" />
                 <Typography
                   variant="h4"
                   sx={{
-                    fontWeight: "bold",
-                    color: "#FFFFFF",
+                    fontWeight: 'bold',
+                    color: '#FFFFFF',
                   }}
                 >
                   Events
@@ -49,17 +49,17 @@ export default function NavBar({ openForm }: Props) {
             <MenuList
               disablePadding
               sx={{
-                display: "flex",
-                color: "#E2E8F0",
+                display: 'flex',
+                color: '#E2E8F0',
               }}
             >
-              <MenuItem sx={{ fontSize: "1.2rem", textTransform: "uppercase" }}>
+              <MenuItem sx={{ fontSize: '1.2rem', textTransform: 'uppercase' }}>
                 Activities
               </MenuItem>
-              <MenuItem sx={{ fontSize: "1.2rem", textTransform: "uppercase" }}>
+              <MenuItem sx={{ fontSize: '1.2rem', textTransform: 'uppercase' }}>
                 About
               </MenuItem>
-              <MenuItem sx={{ fontSize: "1.2rem", textTransform: "uppercase" }}>
+              <MenuItem sx={{ fontSize: '1.2rem', textTransform: 'uppercase' }}>
                 Contact
               </MenuItem>
             </MenuList>
@@ -69,11 +69,11 @@ export default function NavBar({ openForm }: Props) {
               size="large"
               variant="contained"
               sx={{
-                backgroundColor: "#FBBF24",
-                color: "#0F172A",
-                fontWeight: "bold",
-                "&:hover": {
-                  backgroundColor: "#F59E0B",
+                backgroundColor: '#FBBF24',
+                color: '#0F172A',
+                fontWeight: 'bold',
+                '&:hover': {
+                  backgroundColor: '#F59E0B',
                 },
               }}
             >
@@ -83,5 +83,5 @@ export default function NavBar({ openForm }: Props) {
         </Container>
       </AppBar>
     </Box>
-  );
+  )
 }

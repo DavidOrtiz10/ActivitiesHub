@@ -1,0 +1,11 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+msg=$(head -n 1 "$1")
+# Accepts "feat(scope): description" and "feat(scope) - description"
+pattern='^(feat|fix|chore|docs|refactor|test|hotfix|guide)(\(.+\))?(: | - ?).+|^(Merge|Revert) '
+
+if ! echo "$msg" | grep -qE "$pattern"; then
+  echo "Invalid commit message. Use: type(scope): description  or  type(scope) - description"
+  exit 1
+fi

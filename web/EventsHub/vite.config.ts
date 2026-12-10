@@ -1,7 +1,7 @@
-import babel from "@rolldown/plugin-babel";
-import react, { reactCompilerPreset } from "@vitejs/plugin-react";
-import { defineConfig } from "vite";
-import mkcert from "vite-plugin-mkcert";
+import babel from '@rolldown/plugin-babel'
+import react, { reactCompilerPreset } from '@vitejs/plugin-react'
+import { defineConfig } from 'vite'
+import mkcert from 'vite-plugin-mkcert'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -9,4 +9,4 @@ export default defineConfig({
     port: 3000,
   },
   plugins: [react(), babel({ presets: [reactCompilerPreset()] }), mkcert()],
-});
+})
